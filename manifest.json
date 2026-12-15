@@ -1,18 +1,1 @@
-{
-  "name": "STOMACH FIGHT",
-  "short_name": "Stomach Fight",
-  "start_url": "./",
-  "display": "fullscreen",
-  "orientation": "landscape",
-  "background_color": "#090d17",
-  "theme_color": "#10131d",
-  "description": "Bilal's 100-level arcade adventure.",
-  "icons": [
-    {
-      "src": "icon.png",
-      "sizes": "192x192 512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
-    }
-  ]
-}
+{"name":"STOMACH FIGHT","short_name":"STOMACH FIGHT","start_url":"./","scope":"./","display":"fullscreen","orientation":"landscape","background_color":"#090d18","theme_color":"#101426","description":"Bilal's 100-level arcade fighting adventure.","icons":[{"src":"icon.png","sizes":"192x192 512x512","type":"image/png","purpose":"any maskable"}]}
