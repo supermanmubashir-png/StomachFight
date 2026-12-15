@@ -23,6 +23,8 @@ A single-player 2D browser arcade game starring Bilal, with a 200-level campaign
 - Coin rewards, destructible crates/barrels/signs and bonus coins.
 - Costume shop with unlockable outfits and saved equipped costume.
 - Boss gallery with encounter and victory records.
+- Achievement gallery with saved milestones for combos, arena destruction and boss victories.
+- Continue and confirmed New Game options.
 - Secret level-unlock code: `hack1879`.
 
 ## Arenas and controls
