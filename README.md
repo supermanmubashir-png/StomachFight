@@ -1,23 +1,26 @@
- # STOMACH FIGHT
+# STOMACH FIGHT
 
-A single-player 2.5D-style arcade prototype starring Bilal. Fight through 100 levels across changing city locations, defeat the two gang leaders at levels 50 and 100, collect one health-restoring burger per level, and finish with a city celebration.
+A single-player browser arcade game starring Bilal, with a 100-level campaign and two boss encounters.
 
 ## Features
-- 100-level campaign with increasing bot strength and up to 10 normal bots per level.
-- Boss encounters at levels 50 and 100.
-- Two attacks, run, jump, dodge, and a belly-drop ultimate with a 20-second cooldown.
-- Ultimate defeats regular bots in range; bosses take damage but cannot be instantly defeated.
-- One burger pickup per level restores Bilal's health.
-- Keyboard and mouse remapping, plus mobile touch controls.
-- Automatic local progress saving and coins.
-- Fullscreen request after the player starts (browser gesture requirement).
-- PWA manifest and service worker.
+- Playable Bilal hero with a large cartoon stomach design.
+- 100 campaign levels; normal enemy groups grow to a maximum of 10 bots.
+- Boss battles at levels 50 and 100.
+- Two attacks, running, jumping, dodging and belly-drop ultimate.
+- Belly-drop defeats a regular bot in range; bosses take damage but cannot be instantly defeated. Cooldown: 20 seconds.
+- One burger pickup per level restores full health.
+- Ten rotating arena themes and a dynamic day/night cycle.
+- Coins and local autosave for campaign progress and key bindings.
+- Keyboard, mouse remapping and mobile touch controls.
+- Fullscreen requested after a player action; PWA manifest and versioned service worker.
 
 ## Default controls
-WASD movement, Shift run, Space jump, Ctrl dodge, J/K attacks, L ultimate. Remap controls in Settings.
+WASD move, Shift run, Space jump, Ctrl dodge, J/K attacks, L belly-drop ultimate. Remap controls in Settings.
 
-## Icon
-The HTML and manifest reference icon.png. Add your own icon.png to the repository root; it is intentionally not included.
+## Publish
+Host the repository root with GitHub Pages. Keep index.html, manifest.json, sw.js, icon.png and bilal-face.png together in the root. Test on desktop and mobile browsers before announcing a public release.
 
-## Notes
-This initial build uses canvas-drawn placeholder artwork. Replace it with original HD sprite sheets and animations as the art assets are created. Save data is local to each browser/device.
+## Credits
+STOMACH FIGHT — Created by Mubashir.
+
+Note: This is a lightweight 2D canvas arcade game with 2.5D-style depth cues, not a full 3D game.
